@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+
+# macOS system files
+.DS_Store
+
+# Generated Excel files
+*.xlsx
+
+# Email data (contains sensitive information)
+emails/
+*.eml 
